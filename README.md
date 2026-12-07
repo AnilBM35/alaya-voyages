@@ -7,4 +7,4 @@ Minimal homepage preview for Alaya Holidays / Alaya Voyages, a Nepal travel comp
 - Hero: real Everest footage from Wikimedia Commons
 - Homepage only, preview — not the live alayavoyages.com site
 
-Open `index.html` in a browser to view it.
+Open `index.html` in a browser, or view the deployed site on Vercel.
